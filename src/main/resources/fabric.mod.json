@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "sleepclient",
+  "version": "${version}",
+  "name": "Sleep Client",
+  "description": "A clean utility client: menu, HUD, sprint, fullbright, zoom and waypoints.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.sleepclient.SleepClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
