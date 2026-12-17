@@ -1,6 +1,4 @@
- Tap the Name your file... box and type build.gradle.
-Tap the big area under "Enter file contents here" and paste this:
-plugins {
+ plugins {
     id 'fabric-loom' version "${loom_version}"
     id 'maven-publish'
 }
